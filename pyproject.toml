@@ -1,0 +1,17 @@
+[project]
+name = "aprendiendo-uv"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Felipe716", email = "juanguerra327735@correo.itm.edu.co" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+aprendiendo-uv = "aprendiendo_uv:main"
+
+[build-system]
+requires = ["uv_build>=0.12.3,<0.13.0"]
+build-backend = "uv_build"
